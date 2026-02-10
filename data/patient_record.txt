@@ -1,0 +1,19 @@
+Patient Name: Rajesh Kumar
+Age: 58
+Gender: Male
+
+Conditions:
+Type 2 Diabetes since 2016
+Hypertension
+
+Medications:
+Metformin 500mg twice daily
+Insulin 10 units nightly
+Amlodipine 5mg daily
+
+Lab Results:
+HbA1c 8.2% on 12 March 2024
+Fasting glucose 160 mg/dL
+
+Last visit:
+20 June 2024
